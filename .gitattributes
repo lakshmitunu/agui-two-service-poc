@@ -1,1 +1,2 @@
 results.zip filter=lfs diff=lfs merge=lfs -text
+G0_Minimal_Usage_Battery.zip filter=lfs diff=lfs merge=lfs -text
